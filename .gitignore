@@ -4,6 +4,10 @@ app
 check_const
 check_compare
 
+# объектные файлы и каталоги с результатами сборки (make)
+*.o
+/bin/
+
 # сгенерированная документация Doxygen
 /html/
 /latex/
